@@ -2,9 +2,9 @@
 
 Roles mentioning nursing or clinical experience. These may include patient contact. Confirm fieldwork, licensing requirements and schedules with the employer.
 
-**314 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
+**313 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
 
-[All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions)
+[Search by employer or location](https://sawell.app/clinical-review-jobs?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions)
 
 | Company | Role | Location | Focus | Posted |
 | --- | --- | --- | --- | --- |
@@ -80,7 +80,6 @@ Roles mentioning nursing or clinical experience. These may include patient conta
 | ScionHealth | [Resource Case Manager, Tampa/St. Petersburg Market](https://sawell.app/jobs/resource-case-manager-tampa-st-petersburg-market-at-scionhealth-cj_9b67280f19f47c6f23d66e4e1b3bb367fcd06695?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Tampa, FL | Case management | 2026-12-22 |
 | Cape Cod Healthcare | [Case Manager](https://sawell.app/jobs/case-manager-at-cape-cod-healthcare-cj_699990ed8fef09ef26d5b1e7ce305a81200a56d7?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Hyannis, MA | Case management | 2026-12-22 |
 | Sangre de Cristo Community Care | [RN Case Manager - Canon City](https://sawell.app/jobs/rn-case-manager-canon-city-at-sangre-de-cristo-community-care-cj_d10fbbe446e7b25f21ade5b9454f166614c2cf4b?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Cañon City, CO | Case management | 2026-12-22 |
-| Jobgether | [Integrated Case Manager- Registered Nurse](https://sawell.app/jobs/integrated-case-manager-registered-nurse-at-jobgether-cj_b55c6646fbdbb077e59862c5b79e34a3d1b08605?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | US | Case management | 2026-12-22 |
 | UW Health | [RN Case Manager, HIV Primary Care Support Network](https://sawell.app/jobs/rn-case-manager-hiv-primary-care-support-network-at-uw-health-cj_c122f2c92c81d6e5d7b00fa42566396674a7d8a8?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Madison, WI | Case management | 2026-12-22 |
 | Blue Cross NC | [ASD Case Manager](https://sawell.app/jobs/asd-case-manager-at-blue-cross-nc-cj_64dd0ede834980a389de09a8227173bb7bc3a6d8?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | NC | Case management | 2026-12-22 |
 | UnitedHealth Group | [Behavioral Health Care Advocate - Utilization Review, Outpatient - Remote](https://sawell.app/jobs/behavioral-health-care-advocate-utilization-review-outpatient-remote-at-unitedhealth-group-cj_145ff0cecb98e0d06bbca12f5374b33733f8852b?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Tampa, FL | Utilization review | 2026-12-22 |
