@@ -6,6 +6,8 @@ Roles mentioning nursing or clinical experience. These may include patient conta
 
 [Search by employer or location](https://sawell.app/clinical-review-jobs?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 | Company | Role | Location | Focus | Posted |
 | --- | --- | --- | --- | --- |
 | ScionHealth | [Case Manager RN - FT Days](https://sawell.app/jobs/case-manager-rn-ft-days-at-scionhealth-cj_9a73d7c221c4583936f80c56bbf3c384d02322d6?utm_source=github&utm_medium=list&utm_campaign=us-clinical-review-case-management-positions) | Westminster, CO | Case management | 2026-12-26 |
